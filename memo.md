@@ -1,11 +1,13 @@
 # **今日は**
 
-## ・githubにアカウント登録
-## ・Educationをリクエスト
-## ・github.ioにgithub pagesを作成
-### 　html
-### 　github.ioを見る
-## ・wikiを使う
-### 　markdown
-### 　wikiを使ってメモを取る
-### 　複数ページを作ってみる
+<ul type="disc">
+<li>githubにアカウント登録</li>
+<li>Educationをリクエスト</li>
+<li>github.ioにgithub pagesを作成</li>
+</ul>
+html
+github.ioを見る
+wikiを使う
+markdown
+wikiを使ってメモを取る
+複数ページを作ってみる

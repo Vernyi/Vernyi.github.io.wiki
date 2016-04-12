@@ -9,11 +9,11 @@
 <li>html</li>
 <li>github.ioを見る</li>
 </ul>
-<li>wikiを使う<li>
+<li>wikiを使う</li>
 <ul type="circle">
-<li>markdown<li>
+<li>markdown</li>
 </ul>
-<li>wikiを使ってメモを取る<li>
-<li>複数ページを作ってみる<li>
+<li>wikiを使ってメモを取る</li>
+<li>複数ページを作ってみる</li>
 </ul>
 </h2>

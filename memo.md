@@ -1,5 +1,6 @@
-<h1>**今日は**</h1>
+<h1>今日は</h1>
 
+<h2>
 <ul type="disc">
 <li>githubにアカウント登録</li>
 <li>Educationをリクエスト</li>
@@ -15,3 +16,4 @@
 <li>wikiを使ってメモを取る<li>
 <li>複数ページを作ってみる<li>
 </ul>
+</h2>
